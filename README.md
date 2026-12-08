@@ -2,6 +2,26 @@
 
 A placement portal where **students** apply to company job offers, **recruiters** post and manage jobs and review applicants, and **admins** oversee the entire flow. Built as a production-quality full-stack application: TypeScript end-to-end, PostgreSQL (Neon Cloud / Local) with type-safe migrations, role-based JWT authentication, and CI/CD.
 
+## Screenshots
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/portal-student-dash.png" alt="Student dashboard"><p align="center"><b>Student dashboard</b></p></td>
+    <td width="50%"><img src="docs/portal-student-jobs.png" alt="Jobs and eligibility"><p align="center"><b>Jobs and eligibility</b></p></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/portal-recruiter-dash.png" alt="Recruiter dashboard"><p align="center"><b>Recruiter dashboard</b></p></td>
+    <td width="50%"><img src="docs/recruiter-edit-jobs.png" alt="Recruiter: edit jobs"><p align="center"><b>Recruiter: edit jobs</b></p></td>
+  </tr>
+</table>
+
+<p align="center"><img src="docs/portal-admin-dash.png" width="50%" alt="Admin overview"><br><b>Admin overview</b></p>
+
+Screens shown with demo data.
+
 ## Features
 
 - **Authentication & roles** — JWT-based auth with role-based access control: `STUDENT`, `RECRUITER`, `ADMIN`.
